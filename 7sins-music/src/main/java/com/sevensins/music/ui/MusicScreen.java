@@ -1121,7 +1121,11 @@ public final class MusicScreen extends Screen {
                 mm.config().save();
                 return true;
             }
-            if (key == GLFW.GLFW_KEY_V && Screen.hasControlDown()) {
+            long win = client.getWindow().getHandle();
+            boolean ctrl = GLFW.glfwGetKey(win, GLFW.GLFW_KEY_LEFT_CONTROL) == GLFW.GLFW_PRESS
+                    || GLFW.glfwGetKey(win, GLFW.GLFW_KEY_RIGHT_CONTROL) == GLFW.GLFW_PRESS
+                    || GLFW.glfwGetKey(win, GLFW.GLFW_KEY_LEFT_SUPER) == GLFW.GLFW_PRESS;
+            if (key == GLFW.GLFW_KEY_V && ctrl) {
                 String clip = client.keyboard.getClipboard();
                 if (clip != null) fieldSet(f, fieldGet(f) + clip.replaceAll("[\\r\\n\\t]", "").trim());
                 return true;
