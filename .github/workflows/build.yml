@@ -26,11 +26,12 @@ jobs:
           gradle-version: 8.14.3
 
       - name: Clean build
+        working-directory: 7sins-music
         run: gradle clean build --stacktrace
 
       - name: Upload mod jar
         uses: actions/upload-artifact@v4
         with:
           name: 7sins-music-jar
-          path: build/libs/*.jar
+          path: 7sins-music/build/libs/*.jar
           if-no-files-found: error
