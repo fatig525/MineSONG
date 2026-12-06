@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sevensins_music",
+  "version": "${version}",
+  "name": "7Sins Music",
+  "description": "Liquid-glass music player for Minecraft: Spotify, YouTube Music and local files, Dynamic Island and hardware monitor.",
+  "authors": ["7Sins"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.sevensins.music.SevenSinsMusicClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
