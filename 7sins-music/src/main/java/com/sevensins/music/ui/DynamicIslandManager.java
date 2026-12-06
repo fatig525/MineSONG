@@ -151,7 +151,7 @@ public final class DynamicIslandManager {
         int textMaxW = play[0] - 44 - tx - 4;
         GlassRender.text(ctx, tr, GlassRender.fit(tr, t.title, textMaxW), tx, y + 8, GlassRender.argb(Math.round(255 * a), 255, 255, 255));
         GlassRender.text(ctx, tr, GlassRender.fit(tr, t.artist, textMaxW), tx, y + 20, GlassRender.argb(Math.round(190 * a), 220, 225, 240));
-        bars(ctx, play[0] - 36, y + h / 2 - 7, 28, 14, 0xFFE8F0FF, a);
+        bars(ctx, play[0] - 36, y + h / 2 - 7, 28, 14, 6, 0xFFE8F0FF, a);
         button(ctx, play, mx, my, a);
         if (playing) GlassRender.iconPause(ctx, play[0] + 12, play[1] + 12, 10, GlassRender.argb(Math.round(255 * a), 255, 255, 255));
         else GlassRender.iconPlay(ctx, play[0] + 12, play[1] + 12, 11, GlassRender.argb(Math.round(255 * a), 255, 255, 255));
@@ -168,7 +168,7 @@ public final class DynamicIslandManager {
         int maxW = w - 78 - 96;
         GlassRender.text(ctx, tr, GlassRender.fit(tr, t.title, maxW), tx, y + 16, GlassRender.argb(Math.round(255 * a), 255, 255, 255));
         GlassRender.text(ctx, tr, GlassRender.fit(tr, t.artist, maxW), tx, y + 29, GlassRender.argb(Math.round(190 * a), 220, 225, 240));
-        bars(ctx, x + w - 78, y + 14, 60, 26, 0xFFE8F0FF, a);
+        bars(ctx, x + w - 78, y + 14, 60, 26, 12, 0xFFE8F0FF, a);
 
         // progress bar
         int bx = tx, by = y + 52, bw = w - 78 - 14;
